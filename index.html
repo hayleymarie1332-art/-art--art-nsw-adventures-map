@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Everything Anywhere to Nowhere | NSW Adventures</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hero">
+        <div class="hero-content">
+            <h1>🗺️ Everything Anywhere to Nowhere</h1>
+            <p class="subtitle">The Official Adventures Guide</p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-number" id="totalCount">0</span>
+                    <span class="hero-label">Places</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-number" id="visitedCount">0</span>
+                    <span class="hero-label">Visited</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-number" id="savedCount">0</span>
+                    <span class="hero-label">To Visit</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <nav class="category-filter">
+            <button class="filter-btn active" data-filter="all">
+                <span class="filter-icon">🌍</span>
+                <span class="filter-text">All</span>
+            </button>
+            <button class="filter-btn" data-filter="hike">
+                <span class="filter-icon">🥾</span>
+                <span class="filter-text">Hikes</span>
+            </button>
+            <button class="filter-btn" data-filter="walk">
+                <span class="filter-icon">🚶</span>
+                <span class="filter-text">Walks</span>
+            </button>
+            <button class="filter-btn" data-filter="lookout">
+                <span class="filter-icon">👀</span>
+                <span class="filter-text">Lookouts</span>
+            </button>
+            <button class="filter-btn" data-filter="abandoned">
+                <span class="filter-icon">🏚️</span>
+                <span class="filter-text">Abandoned</span>
+            </button>
+            <button class="filter-btn" data-filter="food">
+                <span class="filter-icon">🍽️</span>
+                <span class="filter-text">Food</span>
+            </button>
+            <button class="filter-btn" data-filter="drive">
+                <span class="filter-icon">🚗</span>
+                <span class="filter-text">Drives</span>
+            </button>
+            <button class="filter-btn" data-filter="experience">
+                <span class="filter-icon">✨</span>
+                <span class="filter-text">Experiences</span>
+            </button>
+            <button class="filter-btn" data-filter="nightlife">
+                <span class="filter-icon">🍸</span>
+                <span class="filter-text">Nightlife</span>
+            </button>
+            <button class="filter-btn" data-filter="travel">
+                <span class="filter-icon">✈️</span>
+                <span class="filter-text">Travel</span>
+            </button>
+        </nav>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="🔍 Search places...">
+        </div>
+
+        <div class="places-grid" id="placesGrid">
+            <!-- Places populated by JavaScript -->
+        </div>
+
+        <div class="empty-state" id="emptyState" style="display: none;">
+            <div class="empty-icon">🔍</div>
+            <h3>No places found</h3>
+            <p>Try a different search or category</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>Made with chaos & curiosity ✨ | Add more adventures anytime</p>
+    </footer>
+
+    <script src="assets/js/places.js"></script>
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
